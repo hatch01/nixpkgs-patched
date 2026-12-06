@@ -1656,6 +1656,9 @@
   "module-services-mjolnir-matrix-synapse-antispam": [
     "index.html#module-services-mjolnir-matrix-synapse-antispam"
   ],
+  "module-services-mautrix-meta": [
+    "index.html#module-services-mautrix-meta"
+  ],
   "module-services-mautrix-signal": [
     "index.html#module-services-mautrix-signal"
   ],
@@ -1664,6 +1667,12 @@
   ],
   "module-services-mautrix-signal-migrate-configuration": [
     "index.html#module-services-mautrix-signal-migrate-configuration"
+  ],
+  "module-services-mautrix-telegram": [
+    "index.html#module-services-mautrix-telegram"
+  ],
+  "module-services-mautrix-telegram-migrate": [
+    "index.html#module-services-mautrix-telegram-migrate"
   ],
   "module-services-mautrix-whatsapp": [
     "index.html#module-services-mautrix-whatsapp"
