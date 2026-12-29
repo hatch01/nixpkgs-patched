@@ -6,6 +6,13 @@
   libsignal-ffi,
   zlib,
   versionCheckHook,
+  # This option enables the use of an experimental pure-Go implementation of
+  # the Olm protocol instead of libolm for end-to-end encryption. Using goolm
+  # is not recommended by the mautrix developers, but they are interested in
+  # people trying it out in non-production-critical environments and reporting
+  # any issues they run into.
+  withGoolm ? false,
+  nixosTests,
 }:
 
 let
@@ -51,6 +58,7 @@ buildGoModule (finalAttrs: {
   '';
 
   doInstallCheck = true;
+  passthru.tests.mautrix-signal = nixosTests.mautrix-signal;
   nativeInstallCheckInputs = [ versionCheckHook ];
 
   meta = {
